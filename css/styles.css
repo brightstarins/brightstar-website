@@ -330,3 +330,6 @@ p{margin:0 0 1em}
 .site-footer .brand-logo{height:84px}
 @media (max-width:960px){.brand-logo{height:64px}.nav{inset:134px 0 auto 0}}
 @media (max-width:620px){.brand-logo{height:58px}}
+/* Home product grid: 6 cards, 3 / 2 / 1 per row */
+@media (max-width:960px){.g3.products{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.g3.products{grid-template-columns:1fr}}
