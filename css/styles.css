@@ -333,3 +333,37 @@ p{margin:0 0 1em}
 /* Home product grid: 6 cards, 3 / 2 / 1 per row */
 @media (max-width:960px){.g3.products{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.g3.products{grid-template-columns:1fr}}
+
+/* Story: timeline (home) */
+.journey{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative}
+.journey::before{content:"";position:absolute;top:23px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,var(--blue-light),var(--gold))}
+.chapter{position:relative;text-align:center}
+.chapter .dot{width:48px;height:48px;border-radius:50%;background:#fff;border:2px solid var(--blue-light);color:var(--blue);display:grid;place-items:center;margin:0 auto 22px;position:relative;z-index:1;box-shadow:var(--shadow-sm)}
+.chapter .dot svg{width:22px;height:22px}
+.chapter.now .dot{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.chapter .when{font-size:.75rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
+.chapter h3{font-size:1.22rem;margin:.4em 0 .45em}
+.chapter p{color:var(--muted);font-size:.95rem;margin:0}
+
+/* Story: narrative + compare (about) */
+.story-text p{font-size:1.08rem;color:var(--muted)}
+.story-text b{color:var(--navy)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px}
+.compare .col{border-radius:var(--radius);padding:34px}
+.compare .kept{background:var(--cream);border:1px solid var(--line)}
+.compare .added{background:linear-gradient(160deg,var(--navy) 0%,#123766 100%);color:#dfe5f0}
+.compare .added h3{color:#fff}
+.compare .added .eyebrow{color:var(--gold)}
+.compare h3{font-size:1.45rem}
+
+@media (max-width:960px){
+  .journey{grid-template-columns:1fr;gap:0}
+  .journey::before{display:none}
+  .chapter{text-align:left;display:grid;grid-template-columns:48px 1fr;gap:18px;padding-bottom:30px}
+  .chapter:not(:last-child)::before{content:"";position:absolute;left:23px;top:48px;bottom:0;width:2px;background:var(--blue-light)}
+  .chapter:nth-child(3)::before{background:linear-gradient(180deg,var(--blue-light),var(--gold))}
+  .chapter:last-child{padding-bottom:0}
+  .chapter .dot{margin:0}
+  .compare{grid-template-columns:1fr}
+}
+@media (max-width:620px){.compare .col{padding:26px}}
