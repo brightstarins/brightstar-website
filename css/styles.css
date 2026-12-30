@@ -359,6 +359,10 @@ p {
   width: 22px;
   height: 22px;
 }
+.float-card .ic svg.fa {
+  width: auto;
+  height: 24px;
+}
 .fc-1 {
   left: -34px;
   bottom: 56px;
@@ -1753,4 +1757,55 @@ p {
   .portfolio-cards .product .body {
     padding: 20px;
   }
+}
+
+/* About page: Regional Vice President headshots and initials placeholders */
+.person .avatar {
+  width: 96px;
+  height: 96px;
+  font-size: 1.7rem;
+}
+.avatar-photo {
+  object-fit: cover;
+}
+.founder .avatar-photo {
+  width: 120px;
+  height: 120px;
+}
+
+/* About page: RVP location, second line of the card heading */
+.person .role,
+.person .place {
+  display: block;
+}
+.person .place {
+  margin-top: 2px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* About page: team intro and the group headings under it */
+.team-intro {
+  max-width: 820px;
+}
+.team-group {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  margin-top: 64px;
+}
+
+/* About page: affiliated agency photos (circles, or one wide pill for a couple) */
+.agency-photos {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.agency-photos img {
+  width: 96px;
+  height: 96px;
+  border-radius: 48px;
+  object-fit: cover;
+}
+.agency-photos .pair {
+  width: 202px;
 }
